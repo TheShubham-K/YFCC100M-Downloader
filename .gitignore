@@ -3,3 +3,7 @@
 .idea/
 data/
 *errors.log
+__pycache__/
+
+Pipfile.lock
+
